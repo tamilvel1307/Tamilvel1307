@@ -1,6 +1,15 @@
 Hi there 👋 I'm **Tamilvel C**!  
 
-I’m a B.E in Computer Science and Engineering graduate with a deep passion for full-stack development. I specialize in building dynamic, scalable, and efficient web applications, and I am continuously expanding my knowledge in both front-end and back-end technologies. I enjoy tackling challenges and improving my problem-solving skills through diverse projects that involve end-to-end development.  
+🚀 I'm a Technical Support Engineer at Inspirisys Solutions Pvt Ltd, currently supporting the National Dairy Development Board (NDDB), a large national organisation where reliable IT matters every day.
+
+
+- My work is to keep users productive. I provide L1/L2 support across Windows, resolve hardware, software and network issues, and manage user accounts, access and password resets in Active Directory.
+
+
+- I also support Microsoft 365 (Outlook, Teams, OneDrive), handle printer and peripheral problems, and log and close tickets within SLA following 
+
+
+Skills: Windows | Active Directory | Microsoft 365 | Hardware Troubleshooting | Networking | Incident Management | End-User Support | Technical Support
 
 ---
 
