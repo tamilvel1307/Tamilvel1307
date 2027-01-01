@@ -6,21 +6,33 @@ Hi there 👋 I'm **Tamilvel C**!
 - My work is to keep users productive. I provide L1/L2 support across Windows, resolve hardware, software and network issues, and manage user accounts, access and password resets in Active Directory.
 
 
-- I also support Microsoft 365 (Outlook, Teams, OneDrive), handle printer and peripheral problems, and log and close tickets within SLA following 
-
-
-Skills: Windows | Active Directory | Microsoft 365 | Hardware Troubleshooting | Networking | Incident Management | End-User Support | Technical Support
+- I also support Microsoft 365 (Outlook, Teams, OneDrive), handle printer and peripheral problems, and log and close tickets within SLA following.
 
 ---
 
-💻 **Skills**:  
-- **Languages**: HTML, CSS, JavaScript, Java, MySQL  
-- **Technologies**: React, OOP, DBMS (Latest versions)
+🛠️ Technical Skills
+
+**IT Support & Operations**
+- Technical Troubleshooting (L1/L2 Support), Hardware & Software Support
+- Networking Basics, OS Installation & Configuration (Windows/Linux)
+- Ticketing Tools, Remote Support, Outlook & Enterprise App Support
+
+- **Programming & Backend**
+- Java, Spring Boot, JSP
+
+**Frontend**
+- HTML5, CSS3, JavaScript, ReactJS
+
+**Database**
+- MySQL / SQL
+
+**Tools & Platforms**
+- Git, GitHub, VS Code, Eclipse
 
 🔧 **Currently working on**:  
-- Mastering **React** and **JavaScript** to create advanced, responsive web applications  
-- Enhancing my back-end skills with **Java** and **Spring Boot**  
-- Building a dynamic **website** to showcase my projects and skills  
+### 🔭 Currently Working On
+- Working as an **Associate Engineer - Technical Support** at **Inspirisys Solutions Limited** (Bengaluru).
+- Handling on-site IT infrastructure, L1/L2 troubleshooting, hardware/software support, and enterprise application issues.
 
 ---
 
