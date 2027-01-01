@@ -29,8 +29,8 @@ Hi there 👋 I'm **Tamilvel C**!
 **Tools & Platforms**
 - Git, GitHub, VS Code, Eclipse
 
-🔧 **Currently working on**:  
-### 🔭 Currently Working On
+ 
+### 🔭 Currently Working On:
 - Working as an **Associate Engineer - Technical Support** at **Inspirisys Solutions Limited** (Bengaluru).
 - Handling on-site IT infrastructure, L1/L2 troubleshooting, hardware/software support, and enterprise application issues.
 
